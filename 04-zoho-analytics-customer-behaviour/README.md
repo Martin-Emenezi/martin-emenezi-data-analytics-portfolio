@@ -85,6 +85,24 @@ The Customer Behaviour Analysis dashboard contains five visualisations:
 
 The dashboard combines KPI cards, column charts, combo charts and horizontal bar charts to communicate customer behaviour and commercial performance.
 
+## Dashboard and Visual Evidence
+
+The complete Customer Behaviour Analysis Dashboard is available in the exported PDF below.
+
+**[View Customer Behaviour Analysis Dashboard (PDF)](dashboard/Customer_Behaviour_Analysis.pdf)**
+
+### Individual Chart Visualisations
+
+The following chart images provide a closer look at the key analytical outputs:
+
+1. [Customer Distribution by Segment](dashboard/screenshots/customer-distribution-by-segment.png)
+2. [Revenue Contribution by Customer Segment](dashboard/screenshots/revenue-contribution-by-customer-segment.png)
+3. [Average Customer Spend by Segment](dashboard/screenshots/average-customer-spend-by-segment.png)
+4. [Average Purchase Frequency by Segment](dashboard/screenshots/average-purchase-frequency-by-segment.png)
+5. [Unique Orders by Customer Segment](dashboard/screenshots/unique-orders-by-segment.png)
+
+[Explore all dashboard screenshots](dashboard/screenshots/README.md).
+
 ## Key Business Findings
 
 - Regular customers represent approximately 44.4% of the customer base and contribute approximately 51.9% of total revenue.
