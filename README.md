@@ -38,6 +38,27 @@ A low-code business application successfully developed using Zoho Creator to sup
 
 **Technologies:** Zoho Creator, Low-Code Development and Data Management.
 
+### 4. Customer Behaviour Analysis | Zoho Analytics
+**Status: Completed**
+
+An interactive retail customer analytics project developed using Zoho Analytics and SQL to analyse 5,506 customers across four purchase-frequency segments.
+
+The project examines customer distribution, revenue contribution, average customer spend, purchase frequency and unique orders, translating transactional sales data into actionable business insights.
+
+**Key Highlights:**
+- Customer segmentation based on distinct purchase dates.
+- Revenue and order contribution analysis.
+- Average customer spend and purchase-frequency analysis.
+- SQL-based data aggregation and KPI development.
+- Interactive dashboard development and business recommendations.
+
+**Technologies:** Zoho Analytics, SQL and Microsoft Excel.
+
+**Project Resources:**
+- [View Project Documentation](04-zoho-analytics-customer-behaviour/README.md)
+- [View Consolidated Dashboard PDF](04-zoho-analytics-customer-behaviour/dashboard/Customer_Behaviour_Analysis.pdf)
+- [View Individual Dashboard Charts](04-zoho-analytics-customer-behaviour/dashboard/screenshots/)
+
 ## AI-Assisted Development
 
 I leverage ChatGPT and Claude to accelerate programming, SQL development, troubleshooting, workflow automation and analytical problem-solving. All solutions are reviewed and validated against the intended technical and business requirements.
