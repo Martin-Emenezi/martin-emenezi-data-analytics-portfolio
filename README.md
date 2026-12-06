@@ -31,12 +31,30 @@ An analytical project demonstrating operational performance monitoring, fleet ut
 
 **Technologies:** SQL, PostgreSQL, Python and Power BI.
 
-### 3. Stock Count Management Application
-**Status: Application completed; documentation in progress**
+### 3. Zoho Creator Stock Count Management Application
+**Status: Application and documentation completed**
 
-A low-code business application successfully developed using Zoho Creator to support structured stock-count data capture and management.
+A low-code business application developed using Zoho Creator to support structured stock-count data capture, validation, review, approval and recount management.
 
-**Technologies:** Zoho Creator, Low-Code Development and Data Management.
+The application provides controlled regional access, automated quantity calculations, email notifications, custom audit workflows and record-level traceability. Approved stock-count records are replicated into Microsoft Dynamics, while the data also supports downstream analytics in Zoho Analytics.
+
+**Key Highlights:**
+- Structured stock-count data capture for Tobacco and other business categories.
+- Dynamic form fields and automated data validation.
+- Automatic SKU quantity calculations and case-equivalent summaries.
+- Custom regional and Head Office audit approval workflows.
+- Line-level rejection, recount and record traceability.
+- Automated submission receipts and rejection notifications.
+- Regional access restrictions and audit reporting.
+
+**Technologies:** Zoho Creator, Deluge, Workflow Automation and Data Management.
+
+**Project Resources:**
+- [View Project Overview](03-zoho-stock-count-application/README.md)
+- [Business Requirements](03-zoho-stock-count-application/documentation/business-requirements.md)
+- [Application Architecture](03-zoho-stock-count-application/documentation/application-architecture.md)
+- [Workflows and Validations](03-zoho-stock-count-application/documentation/workflows-and-validations.md)
+- [Reporting and Analytics](03-zoho-stock-count-application/documentation/reporting-and-analytics.md)
 
 ### 4. Customer Behaviour Analysis | Zoho Analytics
 **Status: Completed**
