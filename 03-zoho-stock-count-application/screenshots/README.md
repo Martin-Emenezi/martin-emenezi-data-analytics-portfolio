@@ -1,16 +1,16 @@
 # Stock Count Application – Screenshots
 
-This folder contains selected screenshots demonstrating the Zoho Creator Stock Count Management Application.
+This folder contains visual evidence of the Zoho Creator Stock Count Management Application, demonstrating its interface, stock-count data capture, automated calculations, audit review and notification processes.
 
 ## Screenshots
 
 | Screenshot | Description |
 |---|---|
-| application-dashboard.png | Application landing page and dashboard |
-| stock-count-form.png | Stock count form and data-entry fields |
-| completed-stock-count.png | Example of a completed stock count submission |
-| sku-summary-and-grand-total.png | Automated SKU calculations and grand total |
-| approval-workflow.png | Custom audit approval and rejection workflow |
-| submission-receipt.png | Automated stock count submission receipt |
+| stock-count-application.png | Stock Count Application interface and landing page |
+| completed-stock-count.png | Completed stock count form ready for submission |
+| sku-summary-and-grand-total.png | Automated SKU aggregation, quantity calculations and grand total |
+| approval-workflow.png | Stock count audit report showing approval, rejection and pending statuses |
+| submission-receipt.png | Automated email receipt generated after successful stock count submission |
+| rejection-receipt.png | Rejection notification showing the audit outcome and supporting the recount process |
 
-These screenshots provide visual evidence of the application's interface, functionality and workflow implementation.
+These screenshots provide visual evidence of the application's functionality, workflow automation, audit controls and record traceability.
